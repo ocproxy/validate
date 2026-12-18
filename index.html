@@ -4,87 +4,216 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Consulta de Carteira - Demonstração</title>
+    <title>VALIDAÇÃO DE CARTEIRA DE ESTUDANTE</title>
+
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f5f5f5;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f1f5f9;
             margin: 0;
-            padding: 20px;
+            padding: 24px;
+            color: #1e293b;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .container {
-            max-width: 600px;
-            margin: 40px auto;
-            background: white;
+            width: 100%;
+            max-width: 580px;
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+        }
+
+        .header {
+            background: #004709;
+            color: white;
+            text-align: center;
+            padding: 32px 20px;
+        }
+
+        .header svg {
+            width: 48px;
+            height: 48px;
+        }
+
+        .header h1 {
+            font-size: 23px;
+            margin: 15px 0 8px;
+        }
+
+        .header p {
+            font-size: 14px;
+            color: #dbeafe;
+            margin: 0;
+        }
+
+        .content {
             padding: 30px;
-            border: 1px solid #ddd;
-            border-radius: 5px;
         }
 
-        h3 {
-            text-align: center;
-            color: #333;
-        }
-
-        .aviso {
-            background: #fff3cd;
-            padding: 15px;
-            text-align: center;
-            font-weight: bold;
+        .field {
+            padding: 16px 0;
+            border-bottom: 1px solid #e2e8f0;
         }
 
         .label {
-            font-size: 14px;
+            font-size: 11px;
+            letter-spacing: 1px;
             font-weight: bold;
-            color: #555;
-            margin-top: 25px;
+            color: #64748b;
+            margin-bottom: 8px;
         }
 
-        .valor {
-            font-size: 18px;
-            margin-top: 8px;
+        .value {
+            font-size: 16px;
+            font-weight: 600;
         }
 
-        .resultado {
-            margin-top: 30px;
-            padding: 15px;
-            background-color: #eee;
-            color: #333;
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0 20px;
+        }
+
+        .status {
+            margin-top: 28px;
+            padding: 26px 15px;
+            background: #ecfdf5;
+            border: 1px solid #bbf7d0;
+            border-radius: 12px;
             text-align: center;
-            font-size: 20px;
-            font-weight: bold;
-            border-radius: 4px;
+            color: #15803d;
+        }
+
+        .status svg {
+            width: 56px;
+            height: 56px;
+        }
+
+        .status h2 {
+            font-size: 24px;
+            letter-spacing: 1px;
+            margin: 12px 0 8px;
+        }
+
+        .status p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .footer {
+            text-align: center;
+            color: #64748b;
+            font-size: 12px;
+            margin-top: 24px;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 14px;
+            }
+
+            .content {
+                padding: 22px;
+            }
+
+            .header h1 {
+                font-size: 20px;
+            }
+
+            .value {
+                font-size: 14px;
+            }
         }
     </style>
 </head>
+
 <body>
 
-    <div class="container">
+    <main class="container">
 
-        <div class="aviso">
-            DEMONSTRAÇÃO — SEM VALIDADE OFICIAL
-        </div>
+        <header class="header">
 
-        <h3>CONSULTA DE CARTEIRA DE ESTUDANTE</h3>
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.6"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+                <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+                <path d="m9 12 2 2 4-4"/>
+            </svg>
 
-        <div class="label">SITUAÇÃO:</div>
-        <div class="valor">SIMULAÇÃO</div>
+            <h1>VALIDAÇÃO DE CARTEIRA DE ESTUDANTE</h1>
 
-        <div class="label">NOME DO ALUNO:</div>
-        <div class="valor">Aluno Exemplo</div>
+        </header>
 
-        <div class="label">N° DO CPF:</div>
-        <div class="valor">000.000.000-00</div>
+        <section class="content">
 
-        <div class="label">VALIDADE:</div>
-        <div class="valor">31/03/2027 (data fictícia)</div>
+            <div class="field">
+                <div class="label">NOME DO ALUNO</div>
+                <div class="value">Otávio Bergmann Cassel</div>
+            </div>
 
-        <div class="resultado">
-            TESTE DE INTERFACE
-        </div>
+            <div class="field">
+                <div class="label">INSTITUIÇÃO DE ENSINO</div>
+                <div class="value">Faculdade FASUL Educacional</div>
+            </div>
 
-    </div>
+            <div class="grid">
+
+                <div class="field">
+                    <div class="label">MATRÍCULA</div>
+                    <div class="value">00002885737</div>
+                </div>
+
+                <div class="field">
+                    <div class="label">CPF</div>
+                    <div class="value">025.568.900-45</div>
+                </div>
+
+                <div class="field">
+                    <div class="label">VALIDADE</div>
+                    <div class="value">31/03/2027</div>
+                </div>
+
+                <div class="field">
+                    <div class="label">MODALIDADE</div>
+                    <div class="value">Pós Graduação</div>
+                </div>
+
+            </div>
+
+            <div class="status">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="m7 12 3 3 7-7"/>
+                </svg>
+
+                <h2>VALIDADO</h2>
+            </div>
+
+            <footer class="footer">
+                Faculdade FASUL Educacional
+            </footer>
+
+        </section>
+
+    </main>
 
 </body>
 </html>
